@@ -1,0 +1,7 @@
+fn sum(a, b) {
+    a + b * 2;
+}
+
+fn main() {
+    sum(10, 20);
+}
